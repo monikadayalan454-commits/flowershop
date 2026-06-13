@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -150,25 +151,31 @@
         .about {
             padding: 50px;
             text-align: center;
-            background: oklch(82.3% 0.12 346.018);
+            background:#dcc9a3;
+            
+        }
+        .heading{
+            color:#BE185D;
         }
 
+        .about img,
         .about video {
             width: 500px;
             max-width: 100%;
-            border-radius: 10px;
+            border-radius: 15px;
+            box-shadow:0 4px 15px rgb(0,0, 0,0.15)
         }
 
         /* PRODUCTS */
         .products {
             padding: 50px 8%;
-            background: #d87e99;
+            background:#f3e8ff;
         }
 
         .heading {
             text-align: center;
             font-size: 45px;
-            color: #d63384;
+            color: #BE185D;
         }
 
         .box-container {
@@ -179,7 +186,7 @@
         }
 
         .box {
-            background: rgb(218, 130, 177);
+            background:white;
             padding: 20px;
             text-align: center;
             border-radius: 10px;
@@ -190,7 +197,36 @@
             height: 220px;
             object-fit: cover;
         }
+        .box{
+    position: relative;
+    overflow: hidden;
+}
 
+.icons{
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    width: 100%;
+    background: #e84393;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 0;
+    transition: 0.4s;
+}
+
+.box:hover .icons{
+    bottom: 0;
+}
+
+.icons a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+        
         /* REVIEWS */
 
         .review {
@@ -326,6 +362,11 @@
             <div class="box">
                 <span class="discount">-10%</span>
                 <img src="images/f1.png" alt="">
+                <div class="icons">
+                <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>  
+    </div>
                 <h3> Red Tulip Flower Pot</h3>
                 <div class="price">$12.99 <span>$15.99</span></div>
             </div>
@@ -335,11 +376,21 @@
                 <img src="images/f2.png" alt="">
                 <h3> White Baby's Breath Flower Pot</h3>
                 <div class="price">$12.99 <span>$15.99</span></div>
+                <div class="icons">
+     <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
             </div>
 
             <div class="box">
                 <span class="discount">-5%</span>
                 <img src="images/f9.png" alt="">
+                <div class="icons">
+     <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
                 <h3> pink Tulip Flower Pot</h3>
                 <div class="price">$12.99 <span>$15.99</span></div>
             </div>
@@ -347,6 +398,11 @@
             <div class="box">
                 <span class="discount">-12%</span>
                 <img src="images/f4.png" alt="">
+                <div class="icons">
+    <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
                 <h3>Mini pink blossom Flower Pot</h3>
                 <div class="price">$14.99 <span>$18.99</span></div>
             </div>
@@ -354,6 +410,11 @@
             <div class="box">
                 <span class="discount">-20%</span>
                 <img src="images/f5.png" alt="">
+                <div class="icons">
+    <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
                 <h3>white baby's Breath Flower Pot</h3>
                 <div class="price">$16.99 <span>$21.99</span></div>
             </div>
@@ -361,6 +422,11 @@
             <div class="box">
                 <span class="discount">-8%</span>
                 <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500" alt="">
+                <div class="icons">
+    <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
 
                 <h3>Pastel Rose bouquet Pot</h3>
                 <div class="price">$11.99 <span>$14.99</span></div>
@@ -369,6 +435,11 @@
             <div class="box">
                 <span class="discount">-25%</span>
                 <img src="images/f6.png" alt="">
+                <div class="icons">
+     <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+</div>
                 <h3> Pink Peory Flower Pot</h3>
                 <div class="price">$10.99 <span>$13.99</span></div>
             </div>
@@ -376,6 +447,12 @@
             <div class="box">
                 <span class="discount">-18%</span>
                 <img src="images/f7.png" alt="">
+                <div class="icons">
+                     <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+    
+</div>
                 <h3>  pink Chrysanthemum Pot</h3>
                 <div class="price">$17.99 <span>$22.99</span></div>
             </div>
@@ -383,6 +460,13 @@
             <div class="box">
                 <span class="discount">-10%</span>
                 <img src="images/f8.png" alt="">
+                <div class="icons">
+    
+    <a href="#"><i class="fas fa-heart"></i></a>
+    <a href="#">🛒 Add To Cart</a>
+    <a href="#"><i class="fas fa-share"></i></a>
+
+</div>
                 <h3> White Rose Flower Pot</h3>
                 <div class="price">$15.99 <span>$19.99</span></div>
             </div>
